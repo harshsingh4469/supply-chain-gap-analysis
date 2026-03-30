@@ -168,4 +168,4 @@ MIT License — free to use, modify, and distribute.
 
 ---
 
-*Built as part of supply chain analytics portfolio — Jan 2026*
+
